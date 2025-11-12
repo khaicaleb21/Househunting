@@ -1,0 +1,153 @@
+
+
+
+
+
+:root{
+  --bg-1: #0f1724;
+  --bg-2: #f8fafc;
+  --card: #ffffff;
+  --accent: #06b6d4;
+  --muted: #6b7280;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(2,6,23,0.12);
+  font-size:16px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: "Segoe UI", Roboto, system-ui, -apple-system, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,var(--bg-2) 0%, #e6eef6 100%);
+  color:#0b1220;
+  padding:24px;
+}
+
+
+.container{max-width:1100px;margin:0 auto}
+
+
+header{text-align:center;padding:18px 0}
+header h2{color:var(--accent);font-weight:700;letter-spacing:0.2px}
+
+
+.nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.nav a{
+  text-decoration:none;
+  color: #0b1220;
+  padding:8px 12px;
+  border-radius:10px;
+  background:#fff;
+  border:1px solid rgba(11,17,36,0.06);
+  box-shadow: 0 6px 18px rgba(11,17,36,0.03);
+  font-weight:600;
+}
+
+
+.logo-wrap{display:flex;justify-content:center;margin:16px 0}
+.logo-bg{
+  width:120px;        
+  height:auto;
+  border-radius:10px;
+  object-fit:cover;
+  display:block;
+  border:1px solid rgba(11,17,36,0.06);
+  box-shadow:var(--shadow);
+}
+
+
+img{max-width:100%;height:auto;display:block}
+
+
+.listings{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:14px;
+  margin-top:18px;
+}
+
+
+.house, [class^="House"]{
+  background:var(--card);
+  padding:12px;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  border:1px solid rgba(8,12,20,0.04);
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.house h3{margin:0;font-size:1.05rem}
+.house p{margin:0;color:var(--muted)}
+
+
+.house img{height:140px;object-fit:cover;border-radius:8px;border:1px solid #f1f5f9}
+
+
+.price{color:var(--accent);font-weight:700}
+
+
+@media (max-width:600px){
+  .logo-bg{width:100px}
+  .house img{height:120px}
+}
+
+.nav a,
+.house,
+.house img,
+.logo-bg {
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, color .18s ease;
+}
+
+
+.nav a:hover,
+.nav a:focus {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(11,17,36,0.08);
+  background: var(--accent);
+  color: #fff;
+}
+
+
+.house:hover,
+[class^="House"]:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(2,6,23,0.12);
+}
+
+
+.house img:hover,
+[class^="House"] img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 10px 30px rgba(2,6,23,0.08);
+}
+
+
+.logo-bg:hover {
+  transform: scale(1.04) rotate(-1deg);
+    box-shadow: 0 14px 36px rgba(20)}
+    // ...existing code...
+/* Logo size */
+.logo-bg{
+  width:100px;      /* change to taste (e.g. 80px, 120px) */
+  height:auto;
+  max-width:100%;
+  display:block;
+}
+.house img,
+.Kangaru img,
+[class^="House"] img {
+  width:100%;        
+  max-width:260px;   
+  height:auto;       
+  object-fit:cover; 
+  border-radius:8px;
+}
+
+
+
+.house img {
+  width:100%;
+  height:140px;
+  object-fit:cover;
+}
